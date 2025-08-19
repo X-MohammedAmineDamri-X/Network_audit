@@ -1,0 +1,18 @@
+when_utc,2025-08-19T15:50:37.892947Z
+
+HTTP TESTS
+url,mode,status,final_url,bytes,elapsed_s,error
+https://hydr0.org/,system-proxy,,,0,,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='hydr0.org', port=443): Read timed out. (read timeout=8)""))"
+https://hydr0.org/,direct,,,0,,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='hydr0.org', port=443): Read timed out. (read timeout=8)""))"
+
+PORT PROBES
+host,port,reachable,elapsed_s,error
+google.com,80,True,0.05,
+google.com,443,True,0.05,
+google.com,853,False,,TimeoutError('timed out')
+cloudflare.com,80,True,0.09,
+cloudflare.com,443,True,0.05,
+cloudflare.com,8443,True,0.05,
+one.one.one.one,53,False,,TimeoutError('timed out')
+one.one.one.one,80,True,0.05,
+one.one.one.one,443,True,0.05,
